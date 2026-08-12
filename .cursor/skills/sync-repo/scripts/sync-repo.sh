@@ -59,6 +59,7 @@ else
   echo "==> $BASE_BRANCH already up to date with origin"
 fi
 
+CURRENT_BRANCH="$(git branch --show-current)"
 mapfile -t GONE_BRANCHES < <(git branch -vv | grep ': gone]' | awk '{print $1}' | sed 's/^[* ] //' || true)
 
 if [[ ${#GONE_BRANCHES[@]} -eq 0 ]]; then
@@ -66,7 +67,7 @@ if [[ ${#GONE_BRANCHES[@]} -eq 0 ]]; then
 else
   echo "==> Local branches with gone upstream: ${GONE_BRANCHES[*]}"
   for branch in "${GONE_BRANCHES[@]}"; do
-    if [[ "$branch" == "$BASE_BRANCH" || "$branch" == "master" ]]; then
+    if [[ "$branch" == "$CURRENT_BRANCH" || "$branch" == "$BASE_BRANCH" || "$branch" == "main" || "$branch" == "master" ]]; then
       echo "    Skipped protected branch: $branch"
       continue
     fi

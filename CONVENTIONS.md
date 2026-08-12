@@ -10,6 +10,19 @@ TaskFlow follows a **Spec-Driven Development** approach, where specifications ar
 
 **For humans and AI agents:** the [SDD Workflow for Agents](#sdd-workflow-for-agents) section in this file is the canonical guide for creating PRDs, tech plans, and validating implementation — regardless of which tool you use.
 
+### Guidance architecture
+
+`CONVENTIONS.md` is the single source of truth for project conventions. The portable [AGENTS.md](AGENTS.md) entry point and the Cursor adapters under [.cursor/](.cursor/) provide concise presentations of this policy; they must link back here rather than redefine it.
+
+Supported guidance surfaces in v1:
+
+- Codex-style agents: [AGENTS.md](AGENTS.md)
+- Codex skills: [.agents/skills/](.agents/skills/)
+- Cursor: [.cursor/rules/](.cursor/rules/) and [.cursor/skills/](.cursor/skills/)
+- Shared repository workflow: [workflows/sync-repo.md](workflows/sync-repo.md)
+
+Contributors using another assistant should read [AGENTS.md](AGENTS.md) and this file manually. Add a new adapter only after it references this source and passes equivalent guidance validation.
+
 ---
 
 ## Directory Structure

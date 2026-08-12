@@ -10,7 +10,11 @@ disable-model-invocation: true
 
 # Sync Repo
 
+Shared contract: [`workflows/sync-repo.md`](../../../workflows/sync-repo.md). Canonical project policy: [`CONVENTIONS.md`](../../../CONVENTIONS.md).
+
 Keep the local clone aligned with `origin` after merged PRs delete remote branches.
+
+Use this focused workflow only with explicit intent, and validate the final repository state before delivery.
 
 ## Invoke
 
@@ -27,7 +31,7 @@ Also available in the `/` menu as **sync-repo**. Do not auto-invoke from ambient
 - User runs `/sync-repo`
 - User asks to "update the repo", "pull latest", or "sync with remote"
 - User wants local branches removed after they were deleted on GitHub
-- Starting a new task and the working tree should be on current `main`
+- User explicitly asks to start a new task on current `main`
 
 ## Workflow
 

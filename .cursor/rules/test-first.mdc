@@ -5,6 +5,10 @@ alwaysApply: true
 
 # Test-First (Red → Green → Refactor)
 
+Canonical source: [`CONVENTIONS.md`](../../CONVENTIONS.md) → **SDD Workflow for Agents**. Start with the portable task checklist in [`AGENTS.md`](../../AGENTS.md).
+
+Confirm the approval gates for the PRD and technical plan before implementation, and keep the resulting change focused and reviewable.
+
 ## Default workflow
 
 - Start by writing or updating a failing test that captures the intended behavior (or acceptance criterion).
