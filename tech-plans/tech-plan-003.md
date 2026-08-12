@@ -2,7 +2,7 @@
 
 **Version:** 1.0  
 **Date Created:** 2026-08-12  
-**Status:** Draft  
+**Status:** Implemented (2026-08-12)
 **Tech Stack:** Markdown guidance, Cursor rule/skill adapters, shell workflow, Jest static validation  
 **Implementation of:** [prd-003.md](../specs/prd-003.md) (Cross-Agent Development Guidance)  
 **Builds on:** [CONVENTIONS.md](../CONVENTIONS.md), [tech-plan-001.md](tech-plan-001.md), and [tech-plan-002.md](tech-plan-002.md)
@@ -348,4 +348,4 @@ This feature has no runtime performance impact. Guidance files are small reposit
 | Version | Date | Changes |
 |---------|------|---------|
 | 1.0 | 2026-08-12 | Initial Draft for cross-agent development guidance migration |
-
+| 1.1 | 2026-08-12 | Implemented portable guidance, Cursor adapters, workflow contract, and static validation |

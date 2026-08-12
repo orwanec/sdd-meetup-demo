@@ -40,6 +40,10 @@ PRD (what)  →  Tech plan (how)  →  Code + tests  →  Docs
 
 Each milestone in the tech plan was implemented in a focused pass — one concern at a time, validated against the spec before moving on. See [CONVENTIONS.md](CONVENTIONS.md) for the full SDD workflow and file conventions.
 
+### Contributor guidance
+
+Start with [AGENTS.md](AGENTS.md), the portable task checklist that points to the canonical [CONVENTIONS.md](CONVENTIONS.md). Codex repo skills live under [.agents/skills/](.agents/skills/) and are explicitly invoked as `$sync-repo`; Cursor adapters live under [.cursor/](.cursor/). The shared repository-sync contract is [workflows/sync-repo.md](workflows/sync-repo.md).
+
 ---
 
 ## Quick start
@@ -101,6 +105,8 @@ Full install guide: [SETUP.md](SETUP.md)
 | [specs/prd-001.md](specs/prd-001.md) | Product requirements |
 | [tech-plans/tech-plan-001.md](tech-plans/tech-plan-001.md) | Architecture & milestones |
 | [CONVENTIONS.md](CONVENTIONS.md) | SDD workflow & conventions |
+| [AGENTS.md](AGENTS.md) | Portable contributor and agent task-start guidance |
+| [workflows/sync-repo.md](workflows/sync-repo.md) | Safe, explicitly invoked repository-sync workflow |
 
 ---
 

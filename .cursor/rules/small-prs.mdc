@@ -5,6 +5,10 @@ alwaysApply: true
 
 # Small PRs (Enforced)
 
+Canonical source: [`CONVENTIONS.md`](../../CONVENTIONS.md) → **Key Principles**. Start with the portable task checklist in [`AGENTS.md`](../../AGENTS.md).
+
+Respect approval gates, use test-first validation for behavior changes, and keep each change focused and reviewable.
+
 ## Default PR shape
 
 - One intent per PR (one feature, bugfix, refactor, or chore).

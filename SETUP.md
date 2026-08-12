@@ -109,6 +109,8 @@ Demo accounts (see [scripts/seed.js](scripts/seed.js)):
 
 ## Development workflow
 
+Before starting a change, read [AGENTS.md](AGENTS.md) and the canonical [CONVENTIONS.md](CONVENTIONS.md). Confirm the applicable PRD and technical plan are approved, then follow the test-first and focused-change guidance. Codex repo skills are under [.agents/skills/](.agents/skills/) and use `$skill-name` invocation; repository sync is documented in [workflows/sync-repo.md](workflows/sync-repo.md) and requires explicit intent.
+
 | Command | Purpose |
 |---------|---------|
 | `npm start` | Run the server (production-style) |
@@ -158,3 +160,6 @@ scripts/seed.js         # Demo data seeder
 - [TROUBLESHOOTING.md](TROUBLESHOOTING.md) — common issues and fixes
 - [specs/prd-001.md](specs/prd-001.md) — product requirements
 - [tech-plans/tech-plan-001.md](tech-plans/tech-plan-001.md) — architecture and milestones
+- [AGENTS.md](AGENTS.md) — portable contributor guidance
+- [.agents/skills/](.agents/skills/) — Codex repository skills
+- [workflows/sync-repo.md](workflows/sync-repo.md) — repository-sync contract

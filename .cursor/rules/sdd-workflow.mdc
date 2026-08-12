@@ -5,7 +5,9 @@ alwaysApply: true
 
 # SDD Workflow (Enforced)
 
-Canonical source: `CONVENTIONS.md` → **SDD Workflow for Agents**. This rule gates code changes.
+Portable entry point: [`AGENTS.md`](../../AGENTS.md). Canonical source: [`CONVENTIONS.md`](../../CONVENTIONS.md) → **SDD Workflow for Agents**. This rule gates code changes.
+
+Preserve approval gates, test-first validation, and focused, reviewable changes.
 
 ## Phase order (do not skip)
 

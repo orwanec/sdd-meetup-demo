@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sync Repository"
+  short_description: "Safely sync and clean stale branches"
+  default_prompt: "Use $sync-repo to safely synchronize this repository with origin."
